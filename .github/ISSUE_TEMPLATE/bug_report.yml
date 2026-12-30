@@ -1,0 +1,29 @@
+name: Bug report
+description: Something in FrameMock does not work as expected
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: What happened?
+      description: What you did, what you expected and what you saw.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: FrameMock version
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Phone model and Android version
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Screenshots or recording
+      description: Remove personal information first.
